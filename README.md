@@ -58,7 +58,3 @@ I accept every contribution which makes sense.
 Every help makes me happy.
 
 Everything makes me happy, makes sense. 😉🙂
-
-
-## Authors
-- [Slawomir](https://github.com/hadasbro)
